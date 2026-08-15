@@ -1,0 +1,36 @@
+Copyright (c) 2026 Triage.
+All rights reserved.
+
+Triage (source code, documentation, and branding in this repository)
+is proprietary. No license is granted to copy, modify, merge, publish,
+distribute, sublicense, sell, or create derivative works of that material,
+except as expressly stated below or in a separate written agreement with
+the copyright holder.
+
+Binary builds
+-------------
+If you obtained an official Windows installer or frozen build of Triage
+from the copyright holder (for example Triage_Setup_*.exe or a packaged
+triage.exe), you may install and use that build for your own personal
+or documentary workflow on computers you control. That permission does not
+include rights to redistribute the build, reverse-engineer it for the
+purpose of reusing Triage source, or reuse Triage branding.
+
+Public repository
+-----------------
+This repository does not grant an open-source or other reuse license.
+Viewing the source is allowed; reuse is not, unless separately licensed
+in writing.
+
+Third-party software
+--------------------
+Packaged builds redistribute third-party components (notably PySide6/Qt)
+under their own licenses. Those terms are described in
+THIRD_PARTY_NOTICES.md and the licenses/ folder. Nothing in this file
+changes third-party license rights or obligations.
+
+Warranty
+--------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.

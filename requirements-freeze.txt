@@ -1,0 +1,12 @@
+# Release freeze constraints for official Windows builds.
+# Used by scripts/build_release.ps1 via: pip install -e ".[package]" -c this file
+#
+# To refresh before a release (from an activated .venv):
+#   pip install -U -e ".[package]"
+#   pip show PySide6 shiboken6 python-vlc pyinstaller
+# Then update the four pins below to match, commit, and rebuild.
+
+PySide6==6.11.1
+shiboken6==6.11.1
+python-vlc==3.0.21203
+pyinstaller==6.22.0

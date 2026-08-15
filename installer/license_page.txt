@@ -1,0 +1,21 @@
+Triage — license summary
+
+Full terms: LICENSE (with the app and in the repo).
+
+Triage (app code and branding):
+  Copyright (c) 2026 Triage. All rights reserved.
+  No reuse/redistribution of source or branding.
+  You may install and use this official binary for personal /
+  documentary work on computers you control.
+
+Third-party in this build:
+  PySide6/Qt and related components under their own licenses —
+  see THIRD_PARTY_NOTICES.md and licenses\ (Help → About).
+  Qt is dynamically linked; you may replace those DLLs with a
+  compatible LGPL build of the same modules.
+
+Install separately:
+  - VLC (videolan.org)
+  - FFmpeg (e.g. winget install --id Gyan.FFmpeg -e)
+
+By clicking Next you acknowledge the above.
